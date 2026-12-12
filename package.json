@@ -1,0 +1,17 @@
+{
+  "name": "track-field-sim",
+  "version": "1.0.0",
+  "description": "A browser-based track and field competition manager.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test dist/core.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}

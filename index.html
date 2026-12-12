@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f5">
+  <title>Fieldhouse — Competition management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="dist/core.js"></script>
+  <script defer src="dist/app.js"></script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Fieldhouse home"><span class="brand-mark"><span></span><span></span><span></span></span><span>fieldhouse<span class="brand-dot">.</span></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <button class="meet-switcher" id="meet-switcher" type="button" aria-label="Select competition">
+        <span class="meet-icon">✳</span><span class="meet-switcher-text"><small>YOUR COMPETITION</small><strong id="sidebar-meet">Select a meet</strong></span><span class="switch-chevron">⌄</span>
+      </button>
+      <div class="nav-label">MANAGE</div>
+      <nav class="navigation" aria-label="Main navigation">
+        <button class="nav-link active" data-page="overview"><span class="nav-icon">▦</span> Overview</button>
+        <button class="nav-link" data-page="athletes"><span class="nav-icon">♧</span> Athletes <span class="nav-count" id="athlete-nav-count">0</span></button>
+        <button class="nav-link" data-page="events"><span class="nav-icon">◷</span> Events</button>
+        <button class="nav-link" data-page="results"><span class="nav-icon">▤</span> Results</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">✳</div><strong>Every second counts.</strong><p>All the tools you need for a smoother meet day.</p><button id="help-button">Quick guide <span>↗</span></button></div>
+        <div class="profile"><div class="avatar profile-avatar">FH</div><div><strong>Meet organizer</strong><small>Local workspace</small></div><span class="profile-dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumb-page">Overview</strong></div><div class="top-actions"><button class="mobile-switcher" id="mobile-meet-switcher" aria-label="Select competition">✳ <span>Switch meet</span></button><span class="local-indicator"><i></i> Saved on this device</span><button class="icon-button" id="help-top" aria-label="Open quick guide">?</button><div class="avatar top-avatar">FH</div></div></header>
+      <div class="content" id="content"></div>
+      <footer class="footer"><span>© 2026 Fieldhouse. Made for meet day.</span><span>Made for the love of the sport <span class="footer-heart">♥</span></span></footer>
+    </main>
+  </div>
+  <dialog id="modal"><div id="modal-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
